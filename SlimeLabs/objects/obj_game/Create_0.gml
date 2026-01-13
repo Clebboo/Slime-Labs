@@ -1,0 +1,45 @@
+global.colour=0;
+global.green=0;
+global.red=0;
+global.blue=0;
+global.yellow=0;
+global.open=false;
+global.pressed=false;
+global.timed = false;
+global.complete=false;
+global.pause = false;
+
+
+if (room = Title)
+musicRoom = 1;
+if (room = Levels)
+musicRoom = 1;
+if (room = Story_1)
+musicRoom = 2;
+if (room = Ending_1)
+musicRoom = 2;
+if (room = Level1)
+musicRoom = 3;
+if (room = Level2)
+musicRoom = 3;
+if (room = Level3)
+musicRoom = 3;
+if (room = Level4)
+musicRoom = 3;
+if (room = Level5)
+musicRoom = 3;
+if (room = Level6)
+musicRoom = 3;
+if (room = Level7)
+musicRoom = 3;
+if (room = Level8)
+musicRoom = 3;
+if (room = Level9)
+musicRoom = 3;
+if (room = Level10)
+musicRoom = 3;
+if (room = Testing)
+musicRoom = 3;
+
+paused=false;
+paused_surf=-1;
